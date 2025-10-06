@@ -1,0 +1,203 @@
+{
+  "Navbar": {
+    "AboutUs": "À propos de nous",
+    "Destination": "Destination",
+    "TripsWeHad": "Voyages effectués",
+    "Testimonials": "Témoignages",
+    "HandBook": "Guide"
+  },
+  "Footer": {
+    "Title": "Vietnam Exploration Travel",
+    "Email": "info@vietnamexploration.com",
+    "PhoneLabel": "(+84) 242 242 1212",
+    "PhoneNumber": "+842422421212",
+    "Address": "11/67 alliée 06, rue Mieu Nha, district de Nam Tu Liem, Hanoi"
+  },
+  "AbsoluteFooter": {
+    "Title": "2025 Vietnam Exploration",
+    "Menu": {
+      "Cgv": "CGV",
+      "MentionsLesgales": "Mentions lesgales",
+      "PrivacyPolicy": "Privacy Policy",
+      "Contact": "Contact"
+    },
+    "MenuActions": {
+      "Tripadvisor": "https://www.tripadvisor.com/",
+      "Petitfute": "https://www.petitfute.com/",
+      "WhatApp": "https://www.whatsapp.com/"
+    }
+  },
+  "Social": {
+    "Facebook": "https://www.facebook.com/",
+    "Google": "https://www.google.com/",
+    "Instagram": "https://www.instagram.com/",
+    "Youtube": "https://www.youtube.com/"
+  },
+  "Button": {
+    "ConsultNow": "Demander Conseil",
+    "ExploreNow": "Découvrir Maintenant",
+    "Explore": "Explorer",
+    "ShowMore": "Voir Plus",
+    "Subscribe": "S'abonner"
+  },
+  "Input": {
+    "Register": "Entrez votre adresse e-mail"
+  },
+  "HomePage": {
+    "HerroBanner": {
+      "Subtitle": "Suggestion de Voyage",
+      "Title1": "Voyage Dans 9",
+      "Title2": "Destinations Célèbres du Nord-Ouest",
+      "YearsExpertiseTitle": "Années d’Expérience",
+      "YearsExpertiseValue": "10",
+      "YearsExpertiseDuration": "1",
+      "CustomersTitle": "Clients",
+      "CustomersValue": "2000",
+      "CustomersDuration": "3",
+      "TripsTitle": "Voyages",
+      "TripsValue": "500",
+      "TripsDuration": "2",
+      "Background": "https://storage.googleapis.com/2hglobalstore/upload/2025/09/17090722.herro-banner-video.mp4"
+    },
+    "About": [
+      {
+        "Title": "Entreprise Vietnamienne",
+        "Description": "Basée à Hanoï, vous rencontrerez directement les personnes derrière votre voyage – sans intermédiaires, sans frais supplémentaires. Choisir une agence locale signifie un meilleur accompagnement et un retour pour la région que vous explorez.",
+        "Image": "/images/home-about-1.webp"
+      },
+      {
+        "Title": "Équipe Toujours Prête",
+        "Description": "Les conseillers en voyages et les guides — francophones et forts de plusieurs années d’expérience — associés à une logistique fluide, vous fourniront toutes les ressources nécessaires pour garantir la réussite.",
+        "Image": "/images/home-about-2.webp"
+      },
+      {
+        "Title": "Experts Locaux",
+        "Description": "Grâce à une connaissance approfondie des destinations et de la culture locales, Vietnam Exploration propose des voyages qui vont au-delà des visites — en vous connectant directement avec la population.",
+        "Image": "/images/home-about-3.webp"
+      }
+    ],
+    "Destination": {
+      "Title": "Destination des 3 Régions",
+      "Items": [
+        {
+          "Title": "Nord",
+          "Description": "La région la plus au nord sur la carte du Vietnam, avec la capitale Hanoï",
+          "Video": "https://storage.googleapis.com/2hglobalstore/upload/2025/09/19114030.destination-1.mp4"
+        },
+        {
+          "Title": "Centre",
+          "Description": "La région la plus au nord sur la carte du Vietnam, avec la capitale Hanoï",
+          "Video": "https://storage.googleapis.com/2hglobalstore/upload/2025/09/19113956.destination-2.mp4"
+        },
+        {
+          "Title": "Sud",
+          "Description": "La région la plus au nord sur la carte du Vietnam, avec la capitale Hanoï",
+          "Video": "https://storage.googleapis.com/2hglobalstore/upload/2025/09/19114200.destination-3.mp4"
+        }
+      ]
+    },
+    "TripsWeHad": [
+      {
+        "Title": "Types de Voyages Proposés",
+        "Items": [
+          {
+            "Title": "Randonnée",
+            "Link": "/hiking",
+            "Image": "https://storage.googleapis.com/2hglobalstore/upload/2025/09/20085815.trip-1.jpg"
+          },
+          {
+            "Title": "Moto",
+            "Link": "/motorbike",
+            "Image": "https://storage.googleapis.com/2hglobalstore/upload/2025/09/20085808.trip-2.jpg"
+          },
+          {
+            "Title": "Rencontrer les Habitants",
+            "Link": "/meet-locals",
+            "Image": "https://storage.googleapis.com/2hglobalstore/upload/2025/09/20085748.trip-3.png"
+          },
+          {
+            "Title": "Voiture",
+            "Link": "/car",
+            "Image": "https://storage.googleapis.com/2hglobalstore/upload/2025/09/20085812.trip-4.jpg"
+          }
+        ]
+      },
+      {
+        "Title": "Suggestions",
+        "Items": [
+          {
+            "Title": "Randonnée",
+            "Link": "/hiking",
+            "Image": "https://storage.googleapis.com/2hglobalstore/upload/2025/09/20085815.trip-1.jpg"
+          },
+          {
+            "Title": "Rencontrer les Habitants",
+            "Link": "/meet-locals",
+            "Image": "https://storage.googleapis.com/2hglobalstore/upload/2025/09/20085748.trip-3.png"
+          }
+        ]
+      },
+      {
+        "Title": "Voyage Combiné",
+        "Items": [
+          {
+            "Title": "Moto",
+            "Link": "/motorbike",
+            "Image": "https://storage.googleapis.com/2hglobalstore/upload/2025/09/20085808.trip-2.jpg"
+          }
+        ]
+      }
+    ],
+    "Testimonial": {
+      "Title": "Customer Feedback",
+      "Items": [
+        {
+          "Name": "Lana Meo",
+          "Description": "Ce voyage a été vraiment inoubliable. Des sommets de Ta Xua couverts de nuages aux marchés locaux animés, j’ai découvert des paysages magnifiques et des habitants accueillants. Chaque lieu a apporté des souvenirs uniques, un parcours riche de sens avec Vietnam Exploration.",
+          "FeaturedImage": "https://storage.googleapis.com/2hglobalstore/upload/2025/09/20155537.testimonial-1.png",
+          "Rating": 4,
+          "Country": "Mexique",
+          "Gallery": {
+            "Images": [
+              "https://storage.googleapis.com/2hglobalstore/upload/2025/09/20155614.testimonial-1-1.jpg",
+              "https://storage.googleapis.com/2hglobalstore/upload/2025/09/20155558.testimonial-1-2.jpg",
+              "https://storage.googleapis.com/2hglobalstore/upload/2025/09/20155546.testimonial-1-3.png",
+              "https://storage.googleapis.com/2hglobalstore/upload/2025/09/20155606.testimonial-1-4.jpg"
+            ],
+            "Videos": [
+              "https://storage.googleapis.com/2hglobalstore/upload/2025/09/20155546.testimonial-1-3.png"
+            ]
+          }
+        }
+      ]
+    }
+  },
+  "AboutUsPage": {
+    "HerroBanner": {
+      "Title": "Vietnam Exploration",
+      "YearsExpertiseTitle": "Années d’Expérience",
+      "YearsExpertiseValue": "10",
+      "YearsExpertiseDuration": "1",
+      "CustomersTitle": "Clients",
+      "CustomersValue": "2000",
+      "CustomersDuration": "3",
+      "TripsTitle": "Voyages",
+      "TripsValue": "500",
+      "TripsDuration": "2",
+      "Background": "https://storage.googleapis.com/2hglobalstore/upload/2025/09/19114200.destination-3.mp4"
+    },
+    "About": {
+      "Title": "Explorer la géographie touristique locale du Vietnam",
+      "Paragraphs": [
+        "Vietnam Exploration est une agence de voyages qui crée des séjours sur mesure à travers tout le Vietnam — des circuits en moto ou en voiture aux aventures de trekking.",
+        "Fondée par des guides passionnés et expérimentés, nous vous proposons des expériences uniques pour découvrir le Vietnam autrement et rencontrer les habitants.",
+        "Avec Vietnam Exploration, vous avez un compagnon de confiance pour vos vacances au Vietnam."
+      ],
+      "Images": [
+        "https://storage.googleapis.com/2hglobalstore/upload/2025/10/04155904.about-us-1.png",
+        "https://storage.googleapis.com/2hglobalstore/upload/2025/10/04155925.about-us-2.jpg",
+        "https://storage.googleapis.com/2hglobalstore/upload/2025/10/04155927.about-us-3.jpg"
+      ]
+    }
+  }
+}

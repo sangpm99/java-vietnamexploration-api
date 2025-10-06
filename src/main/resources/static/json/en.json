@@ -1,0 +1,203 @@
+{
+  "Navbar": {
+    "AboutUs": "About Us",
+    "Destination": "Destination",
+    "TripsWeHad": "Trips We Had",
+    "Testimonials": "Testimonials",
+    "HandBook": "HandBook"
+  },
+  "Footer": {
+    "Title": "Vietnam Exploration Travel",
+    "Email": "info@vietnamexploration.com",
+    "PhoneLabel": "(+84) 242 242 1212",
+    "PhoneNumber": "+842422421212",
+    "Address": "11/67 alliée 06, rue Mieu Nha, district de Nam Tu Liem, Hanoi"
+  },
+  "AbsoluteFooter": {
+    "Title": "2025 Vietnam Exploration",
+    "Menu": {
+      "Cgv": "CGV",
+      "MentionsLesgales": "Mentions lesgales",
+      "PrivacyPolicy": "Privacy Policy",
+      "Contact": "Contact"
+    },
+    "MenuActions": {
+      "Tripadvisor": "https://www.tripadvisor.com/",
+      "Petitfute": "https://www.petitfute.com/",
+      "WhatApp": "https://www.whatsapp.com/"
+    }
+  },
+  "Social": {
+    "Facebook": "https://www.facebook.com/",
+    "Google": "https://www.google.com/",
+    "Instagram": "https://www.instagram.com/",
+    "Youtube": "https://www.youtube.com/"
+  },
+  "Button": {
+    "ConsultNow": "Consult Now",
+    "ExploreNow": "Explore Now",
+    "Explore": "Explore",
+    "ShowMore": "Show More",
+    "Subscribe": "Subscribe"
+  },
+  "Input": {
+    "Register": "Enter your e-mail address"
+  },
+  "HomePage": {
+    "HerroBanner": {
+      "Subtitle": "Trip Suggestion",
+      "Title1": "Travel 9 famous",
+      "Title2": "Northwest destinations",
+      "YearsExpertiseTitle": "Years' Expertise",
+      "YearsExpertiseValue": "10",
+      "YearsExpertiseDuration": "1",
+      "CustomersTitle": "Customers",
+      "CustomersValue": "2000",
+      "CustomersDuration": "3",
+      "TripsTitle": "Trips",
+      "TripsValue": "500",
+      "TripsDuration": "2",
+      "Background": "https://storage.googleapis.com/2hglobalstore/upload/2025/09/17090722.herro-banner-video.mp4"
+    },
+    "About": [
+      {
+        "Title": "Vietnamese Company",
+        "Description": "Based in Hanoi, you'll meet the people behind your trip – no middlemen, no extra fees. Choosing a local company means better support and giving back to the place you explore.",
+        "Image": "/images/home-about-1.webp"
+      },
+      {
+        "Title": "Team Always Ready",
+        "Description": "Tour consultants and guides — fluent in French and with years of experience — along with seamless logistics, will provide all the resources needed to ensure the success.",
+        "Image": "/images/home-about-2.webp"
+      },
+      {
+        "Title": "Local Experts",
+        "Description": "With deep knowledge of local destinations and culture, Vietnam Exploration offers journeys that go beyond sightseeing — connecting you with the people.",
+        "Image": "/images/home-about-3.webp"
+      }
+    ],
+    "Destination": {
+      "Title": "Destination of 3 Regions",
+      "Items": [
+        {
+          "Title": "North",
+          "Description": "The highest area on the map of Vietnam, with the capital Hanoi",
+          "Video": "https://storage.googleapis.com/2hglobalstore/upload/2025/09/19114030.destination-1.mp4"
+        },
+        {
+          "Title": "Central",
+          "Description": "The highest area on the map of Vietnam, with the capital Hanoi",
+          "Video": "https://storage.googleapis.com/2hglobalstore/upload/2025/09/19113956.destination-2.mp4"
+        },
+        {
+          "Title": "South",
+          "Description": "The highest area on the map of Vietnam, with the capital Hanoi",
+          "Video": "https://storage.googleapis.com/2hglobalstore/upload/2025/09/19114200.destination-3.mp4"
+        }
+      ]
+    },
+    "TripsWeHad": [
+      {
+        "Title": "Types of trips we have",
+        "Items": [
+          {
+            "Title": "Hiking",
+            "Link": "/hiking",
+            "Image": "https://storage.googleapis.com/2hglobalstore/upload/2025/09/20085815.trip-1.jpg"
+          },
+          {
+            "Title": "Motorbike",
+            "Link": "/motorbike",
+            "Image": "https://storage.googleapis.com/2hglobalstore/upload/2025/09/20085808.trip-2.jpg"
+          },
+          {
+            "Title": "Meet Locals",
+            "Link": "/meet-locals",
+            "Image": "https://storage.googleapis.com/2hglobalstore/upload/2025/09/20085748.trip-3.png"
+          },
+          {
+            "Title": "Car",
+            "Link": "/car",
+            "Image": "https://storage.googleapis.com/2hglobalstore/upload/2025/09/20085812.trip-4.jpg"
+          }
+        ]
+      },
+      {
+        "Title": "Suggestions",
+        "Items": [
+          {
+            "Title": "Hiking",
+            "Link": "/hiking",
+            "Image": "https://storage.googleapis.com/2hglobalstore/upload/2025/09/20085815.trip-1.jpg"
+          },
+          {
+            "Title": "Meet Locals",
+            "Link": "/meet-locals",
+            "Image": "https://storage.googleapis.com/2hglobalstore/upload/2025/09/20085748.trip-3.png"
+          }
+        ]
+      },
+      {
+        "Title": "Compound trip",
+        "Items": [
+          {
+            "Title": "Motorbike",
+            "Link": "/motorbike",
+            "Image": "https://storage.googleapis.com/2hglobalstore/upload/2025/09/20085808.trip-2.jpg"
+          }
+        ]
+      }
+    ],
+    "Testimonial": {
+      "Title": "Customer Feedback",
+      "Items": [
+        {
+          "Name": "Lana Meo",
+          "Description": "This trip was truly unforgettable. From the cloud-covered peaks of Ta Xua to vibrant local markets, I explored stunning landscapes and welcoming people. Each place brought unique memories, a meaningful journey with Vietnam Exploration. Along winding mountain passes, I witnessed endless seas of clouds, golden terraced rice fields, and hidden waterfalls. Evenings were filled with local cuisine, traditional music, and the warmth of communities that opened their doors to travelers. The combination of breathtaking scenery and authentic cultural encounters made the journey not only visually stunning but also deeply enriching. Every step revealed a new story, a fresh perspective, and a reminder of the beauty and diversity that Vietnam holds.",
+          "FeaturedImage": "https://storage.googleapis.com/2hglobalstore/upload/2025/09/20155537.testimonial-1.png",
+          "Rating": 4,
+          "Country": "Mexico",
+          "Gallery": {
+            "Images": [
+              "https://storage.googleapis.com/2hglobalstore/upload/2025/09/20155614.testimonial-1-1.jpg",
+              "https://storage.googleapis.com/2hglobalstore/upload/2025/09/20155558.testimonial-1-2.jpg",
+              "https://storage.googleapis.com/2hglobalstore/upload/2025/09/20155546.testimonial-1-3.png",
+              "https://storage.googleapis.com/2hglobalstore/upload/2025/09/20155606.testimonial-1-4.jpg"
+            ],
+            "Videos": [
+              "https://storage.googleapis.com/2hglobalstore/upload/2025/09/20155546.testimonial-1-3.png"
+            ]
+          }
+        }
+      ]
+    }
+  },
+  "AboutUsPage": {
+    "HerroBanner": {
+      "Title": "Vietnam Exploration",
+      "YearsExpertiseTitle": "Years' Expertise",
+      "YearsExpertiseValue": "10",
+      "YearsExpertiseDuration": "1",
+      "CustomersTitle": "Customers",
+      "CustomersValue": "2000",
+      "CustomersDuration": "3",
+      "TripsTitle": "Trips",
+      "TripsValue": "500",
+      "TripsDuration": "2",
+      "Background": "https://storage.googleapis.com/2hglobalstore/upload/2025/09/19114200.destination-3.mp4"
+    },
+    "About": {
+      "Title": "Exploring the local tourism geography of Vietnam",
+      "Paragraphs": [
+        "Vietnam Exploration is a travel company creating tailor-made journeys across Vietnam — from motorbike and car trips to trekking adventures.",
+        "Founded by passionate, experienced guides, we bring you unique experiences to discover Vietnam differently and connect with locals.",
+        "With Vietnam Exploration, you have a trusted companion for your holiday in Vietnam."
+      ],
+      "Images": [
+        "https://storage.googleapis.com/2hglobalstore/upload/2025/10/04155904.about-us-1.png",
+        "https://storage.googleapis.com/2hglobalstore/upload/2025/10/04155925.about-us-2.jpg",
+        "https://storage.googleapis.com/2hglobalstore/upload/2025/10/04155927.about-us-3.jpg"
+      ]
+    }
+  }
+}
