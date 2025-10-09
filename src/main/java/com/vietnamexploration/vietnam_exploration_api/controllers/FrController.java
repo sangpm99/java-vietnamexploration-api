@@ -10,10 +10,17 @@ import org.springframework.web.bind.annotation.RestController;
 
 @RestController
 public class FrController {
-    @GetMapping("/api/fr/getContent")
+    @GetMapping("/api/fr/getLayout")
+    public Map<String, Object> getLayout() throws Exception {
+        ObjectMapper mapper = new ObjectMapper();
+        InputStream is = getClass().getResourceAsStream("/static/json/layouts/fr.json");
+        return mapper.readValue(is, new TypeReference<Map<String, Object>>() {});
+    }
+
+    @GetMapping("/api/fr/getHomePage")
     public Map<String, Object> getContent() throws Exception {
         ObjectMapper mapper = new ObjectMapper();
-        InputStream is = getClass().getResourceAsStream("/static/json/fr.json");
+        InputStream is = getClass().getResourceAsStream("/static/json/pages/home/fr.json");
         return mapper.readValue(is, new TypeReference<Map<String, Object>>() {});
     }
 }

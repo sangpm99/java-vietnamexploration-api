@@ -1,38 +1,4 @@
 {
-  "Navbar": {
-    "AboutUs": "À propos de nous",
-    "Destination": "Destination",
-    "TripsWeHad": "Voyages effectués",
-    "Testimonials": "Témoignages",
-    "HandBook": "Guide"
-  },
-  "Footer": {
-    "Title": "Vietnam Exploration Travel",
-    "Email": "info@vietnamexploration.com",
-    "PhoneLabel": "(+84) 242 242 1212",
-    "PhoneNumber": "+842422421212",
-    "Address": "11/67 alliée 06, rue Mieu Nha, district de Nam Tu Liem, Hanoi"
-  },
-  "AbsoluteFooter": {
-    "Title": "2025 Vietnam Exploration",
-    "Menu": {
-      "Cgv": "CGV",
-      "MentionsLesgales": "Mentions lesgales",
-      "PrivacyPolicy": "Privacy Policy",
-      "Contact": "Contact"
-    },
-    "MenuActions": {
-      "Tripadvisor": "https://www.tripadvisor.com/",
-      "Petitfute": "https://www.petitfute.com/",
-      "WhatApp": "https://www.whatsapp.com/"
-    }
-  },
-  "Social": {
-    "Facebook": "https://www.facebook.com/",
-    "Google": "https://www.google.com/",
-    "Instagram": "https://www.instagram.com/",
-    "Youtube": "https://www.youtube.com/"
-  },
   "Button": {
     "ConsultNow": "Demander Conseil",
     "ExploreNow": "Découvrir Maintenant",
